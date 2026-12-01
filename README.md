@@ -16,7 +16,7 @@ This is a Spring Boot web application that displays "Krishna Devops Training" on
    mvn spring-boot:run
    ```
 
-3. Open your browser and go to `http://localhost:8080` to see the main page.
+3. Open your browser and go to `http://localhost:8081` to see the main page.
 
 ## Building the JAR
 

@@ -42,3 +42,11 @@ The application will start on port 8080 by default.
 
 - Ensure Java and Maven are installed and in your PATH.
 - If port 8080 is in use, you can change it in `src/main/resources/application.properties` by adding **`server.port=8081**` or another port.
+
+```bash
+export JAVA_HOME="/usr/lib/jvm/java-17-openjdk-amd64"
+mvn clean package
+export JENKINS_NODE_COOKIE=dontKillMe
+export BUILD_ID=dontKillMe
+nohup java -jar target/krishna-devops-training-0.0.1-SNAPSHOT.jar &
+```
